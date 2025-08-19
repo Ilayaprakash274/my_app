@@ -40,7 +40,7 @@ const SignUp=() =>{
 
       <label>  UserName:<span className='mandatory'>*</span></label>
       <input
-        type="tel"
+        type="password"
         value={Uname}
         onChange={(e) => setUserName(e.target.value)}
         placeholder="Enter your Username">
