@@ -30,7 +30,7 @@ const SignUp=() =>{
   return (
     <div className='form'>
       <h1>SignUp</h1>
-      <label> Name:<span className='mandatory'>*</span></label>
+      <label> Name:<span className='mandatory'>5</span></label>
       <input
         type="text"
         value={fname}
