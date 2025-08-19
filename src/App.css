@@ -1,0 +1,79 @@
+.signup-page {
+  min-height: 100vh; /* Full screen height */
+  background-image: url('/truck3.png'); /* If image is in public/assets/images */
+  background-size: cover;       /* Cover entire background */
+  background-position: center;  /* Center image */
+  background-repeat: no-repeat; /* No repeat */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.form {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: beige;
+}
+
+h1 {
+    text-align: center;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="password"] {
+    width: 90%;
+    margin: 8px, 0;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+button {
+    width: 100%;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+
+.mandatory {
+    color: red;
+    font-weight: bold;
+}
+
+.indicator {
+    color: red;
+    font-size: 0.9rem;
+}
+
+p {
+    color: green;
+    font-style: italic;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+h4 {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    width: 60%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
